@@ -1,0 +1,50 @@
+iniciar.txt
+
+# Credenciais e configurações locais; o exemplo contém somente valores públicos.
+.env
+.env.*
+!.env.example
+
+# Ambientes virtuais, dependências instaladas e cache Python.
+venv/
+.venv/
+env/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Checkpoints e caches de modelos permanecem fora do código-fonte.
+.cache/
+.huggingface/
+models/
+ModeloToxidade/
+*.safetensors
+*.pt
+*.pth
+pytorch_model*.bin
+*.onnx
+
+# Arquivos de trabalho locais.
+.superpowers/
+.worktrees/
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Logs locais podem conter metadados operacionais e nunca devem ser versionados.
+*.log
+logs/
+artifacts/evidence_exports/
+artifacts/source-export/
+
+# Corpus privados: metadados, transcrições e relatórios de auditoria.
+data/demo_corpus/*
+!data/demo_corpus/README.md
